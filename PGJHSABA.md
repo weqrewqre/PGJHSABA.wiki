@@ -1,0 +1,3 @@
+Thanksgiving Day is coming! We are introducing this vision challenge based on the elements of Thanksgiving. On the home page you are free to choose the difficulty of the challenge, the most important thing in the challenge is not to be nervous, let your eyes look further, remember the approximate location of these things, and quickly find them when the countdown ends. This is a challenge that exercises your reflexes and thinking skills. Enjoy it and share it with those around you!
+
+email:xvowlkfjsic@yahoo.com
